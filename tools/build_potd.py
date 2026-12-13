@@ -360,6 +360,7 @@ def main():
          f"📘 **The whole thing as one book:** [book/{BOOK_NAME}](book/{BOOK_NAME}) "
          f"({total_pages} pages, {mb:.0f} MB, with clickable contents and bookmarks)",
          "",
+         *([f"📋 **Tracker:** [tracker.csv](tracker.csv) has every daily problem with its LeetCode link and notes link. Open it in Excel or Google Sheets and tick them off as you go.", ""] if os.path.exists(os.path.join(a.out, "tracker.csv")) else []),
          "## How to use this",
          "",
          "1. Pick a pattern below. Start with the Easy problems in it.",

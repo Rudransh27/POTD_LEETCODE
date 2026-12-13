@@ -6,6 +6,8 @@ Handwritten notes for every LeetCode Problem of the Day I solved from Aug 2026 t
 
 📘 **The whole thing as one book:** [book/LeetCode-POTD-120-Days.pdf](book/LeetCode-POTD-120-Days.pdf) (857 pages, 85 MB, with clickable contents and bookmarks)
 
+📋 **Tracker:** [tracker.csv](tracker.csv) has every daily problem with its LeetCode link and notes link. Open it in Excel or Google Sheets and tick them off as you go.
+
 ## How to use this
 
 1. Pick a pattern below. Start with the Easy problems in it.
