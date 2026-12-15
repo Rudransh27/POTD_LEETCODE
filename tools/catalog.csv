@@ -119,5 +119,6 @@ Day,Date,Problem #,Title,Difficulty,Chapter (main pattern),LeetCode topics,PDF f
 118,2026-12-11,3983,Subsequence After One Replacement,Medium,Two Pointers,"Two Pointers, String",,,FALSE
 119,2026-12-12,3732,Maximum Product of Three Elements After One Replacement,Medium,Greedy,"Math, Greedy, Sorting",LeetCode_3732_Notes.pdf,,TRUE
 120,2026-12-13,1844,Replace All Digits with Characters,Easy,Strings,String,LeetCode_1844_Notes.pdf,,TRUE
+121,2026-12-15,1992,Find All Groups of Farmland,Medium,Graphs & Union-Find,"Array, DFS, BFS, Matrix",LeetCode_1992_Notes.pdf,,TRUE
 Bonus,,2213,Longest Substring of One Repeating Character,Hard,Bonus,"Array, String, Segment Tree, Ordered Set",2213. Longest Substring of One Repeating Character.pdf,,TRUE
 Bonus,2026-10-31,DSA,Dijkstra Shortest Path Algorithm,,Bonus,"Graphs, Shortest Path, Min-Heap, Greedy",Dijkstra_Notes.pdf,,TRUE

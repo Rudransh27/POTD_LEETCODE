@@ -1,8 +1,8 @@
 # 120 Days of LeetCode POTD
 
-Handwritten notes for every LeetCode Problem of the Day I solved from Aug 2026 to Dec 2026: **95 problems**, sorted by **pattern** instead of by date, so you can practise one topic at a time.
+Handwritten notes for every LeetCode Problem of the Day I solved from Aug 2026 to Dec 2026: **96 problems**, sorted by **pattern** instead of by date, so you can practise one topic at a time.
 
-**Easy 19 · Medium 54 · Hard 22**
+**Easy 19 · Medium 55 · Hard 22**
 
 📘 **The whole thing as one book:** [book/LeetCode-POTD-120-Days.pdf](book/LeetCode-POTD-120-Days.pdf) (857 pages, 85 MB, with clickable contents and bookmarks)
 
@@ -33,7 +33,7 @@ Handwritten notes for every LeetCode Problem of the Day I solved from Aug 2026 t
 | 13 | [Matrix & Geometry](#13-matrix--geometry) | 4 | 2 · 2 · 0 |
 | 14 | [Simulation & Design](#14-simulation--design) | 1 | 0 · 1 · 0 |
 | 15 | [Trees](#15-trees) | 3 | 0 · 2 · 1 |
-| 16 | [Graphs & Union-Find](#16-graphs--union-find) | 7 | 0 · 6 · 1 |
+| 16 | [Graphs & Union-Find](#16-graphs--union-find) | 8 | 0 · 7 · 1 |
 | 17 | [Dynamic Programming](#17-dynamic-programming) | 10 | 0 · 6 · 4 |
 | 18 | [Game Theory](#18-game-theory) | 5 | 1 · 2 · 2 |
 | 19 | [Segment Tree & BIT](#19-segment-tree--bit) | 2 | 0 · 0 · 2 |
@@ -227,6 +227,7 @@ Handwritten notes for every LeetCode Problem of the Day I solved from Aug 2026 t
 | 2026-10-26 | 3619 | [Count Islands With Total Value Divisible by K](https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/) | Medium | [PDF](16-graphs-union-find/3619-count-islands-with-total-value-divisible-by-k.pdf) |
 | 2026-10-30 | 3970 | [Shortest Path With At Most K Consecutive Identical Characters](https://leetcode.com/problems/shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium | [PDF](16-graphs-union-find/3970-shortest-path-with-at-most-k-consecutive-identical-characters.pdf) |
 | 2026-12-02 | 1202 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | Medium | [PDF](16-graphs-union-find/1202-smallest-string-with-swaps.pdf) |
+| 2026-12-15 | 1992 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | [PDF](16-graphs-union-find/1992-find-all-groups-of-farmland.pdf) |
 | 2026-12-06 | 2097 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Hard | [PDF](16-graphs-union-find/2097-valid-arrangement-of-pairs.pdf) |
 
 ## 17 Dynamic Programming
